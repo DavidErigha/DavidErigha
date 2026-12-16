@@ -1,17 +1,14 @@
-# Hello there; Welcome 👋🏾
+# Hi, I'm David Erigha 👋🏾
 
+**Fashion Entrepreneur | Digital Marketing Manager and AI Annotation**
+MSc Management with Digital Marketing (Distinction), University of Hertfordshire
+B.Eng Information and Communications Engineering, Covenant University
 
-I'm a Software Engineer and Content Creator
-**Here's a quick summary about me**:
+Founder of David Dizi Enterprises, a menswear fashion business I built and ran from 2016 to 2025. I now focus on digital marketing and AI innovation for small businesses and startups, and I'm interested in graduate and early-career roles in digital marketing management, marketing and AI innovation.
 
-- 😊 Pronouns: He/him
-- 💡 Fun fact: I'm currently studying at AltSchool Africa [School of Software Engineering](https://altschoolafrica.com/schools/engineering) Class of 2022.
-- 🌱 I’m currently learning HTML, CSS, JavaScript
-- 😊 I’m looking for help with open source projects, hackathons, internships, and entry-level opportunities.
-- 💼 Job interests: Software Engineer, Front Engineer, or UI Engineer (Intern or Junior level).
-- 📫 You can [view my resume](#) and contact me by emailing daviderigha@gmail.com.
+- 📍 Hatfield, England
+- 💻 JavaScript — including building PowerPoint decks programmatically with pptxgenjs
+- 🔗 [LinkedIn](https://www.linkedin.com/in/david-erigha-900bba124)
+- 📫 daviderigha@gmail.com
 
----
-
-| <img align="center" src="https://github-readme-stats.vercel.app/api?username=DavidErigha&show_icons=true&include_all_commits=true&hide_border=true" alt="David's GitHub stats" /> | <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=daviderigha&langs_count=8&layout=compact&hide_border=true" alt="David's GitHub stats" /> |
-| ------------- | ------------- |
+Outside work: music, football, graphic design, tech trends, reading and writing.
